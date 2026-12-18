@@ -2,23 +2,23 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/TU_USUARIO)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu@correo.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/sergio-riera-aa784a3a0)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](sergioriera68@gmail.com)
 
 </div>
 
 ---
 
-## 👋 Hola, soy [Tu nombre]
+## 👋 Hola, soy Sergio Riera
 
 Estoy empezando mi carrera en **ciencia de datos** y este perfil es mi lugar para mostrar lo que voy aprendiendo y construyendo.
 Me gusta encontrar patrones en los datos, hacer preguntas y convertir los resultados en algo que cualquiera pueda entender.
 
-- 🔭 Actualmente: **[estudiando ciencia de datos / construyendo mi portafolio]**
+- 🔭 Actualmente: **Estudiando ciencia de datos/ estudiando economía / construyendo mi portafolio**
 - 🌱 Aprendiendo: **[lo que estés viendo ahora, ej. aprendizaje supervisado]**
 - 💼 Busco: **mi primera oportunidad como Data Scientist / Data Analyst junior**
-- 🌎 Ubicación: **[Ciudad, País]**
-- 🗣️ Idiomas: **Español, [Inglés nivel X]**
+- 🌎 Ubicación: **Guayaquil, Ecuador**
+- 🗣️ Idiomas: **Español, Inglés nivel intermedio alto**
 
 ---
 
@@ -62,7 +62,6 @@ Me gusta encontrar patrones en los datos, hacer preguntas y convertir los result
 
 ## 🚀 Proyectos
 
-> Cada proyecto tiene su propio repositorio con el problema, los datos, la metodología y las conclusiones.
 
 | Proyecto | Qué hace | Herramientas | Resultado |
 |---|---|---|---|
@@ -70,14 +69,13 @@ Me gusta encontrar patrones en los datos, hacer preguntas y convertir los result
 | [**[Nombre del proyecto 2]**](https://github.com/TU_USUARIO/proyecto-2) | [Una línea sobre el problema que resuelve] | Python, SQL | [Hallazgo principal] |
 | [**[Nombre del proyecto 3]**](https://github.com/TU_USUARIO/proyecto-3) | [Una línea sobre el problema que resuelve] | Python, scikit-learn | [Métrica obtenida, ej. F1 = 0.xx] |
 
-💡 *Consejo: es mejor mostrar 3 proyectos bien explicados que 10 a medias. Pon solo métricas reales de tus propios modelos.*
 
 ---
 
 ## 🎓 Formación
 
-- **Data Science**: [TripleTen], [año de inicio – año estimado de graduación]
-- **[Tu carrera o estudios previos]**: [Institución]
+- **Data Science**: TripleTen, 2026-2027
+- **Economía**: Espol, 2023-Actualmente
 
 ---
 
@@ -85,8 +83,8 @@ Me gusta encontrar patrones en los datos, hacer preguntas y convertir los result
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true" alt="top languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Debonsr&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Debonsr&layout=compact&theme=tokyonight&hide_border=true" alt="top languages"/>
 
 </div>
 
@@ -95,6 +93,6 @@ Me gusta encontrar patrones en los datos, hacer preguntas y convertir los result
 ## 📫 Hablemos
 
 Estoy abierto/a a oportunidades, colaboraciones y a recibir feedback sobre mis proyectos.
-Escríbeme por [LinkedIn](https://linkedin.com/in/TU_USUARIO) o a **tu@correo.com**.
+Escríbeme por [LinkedIn](www.linkedin.com/in/sergio-riera-aa784a3a0) o a **sergioriera68@gmail.com**.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=90&section=footer" width="100%" alt="footer"/>
