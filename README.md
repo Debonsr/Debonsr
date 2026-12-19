@@ -1,4 +1,4 @@
-<img src="banner.svg" width="100%" alt="Sergio, Aspirante Junior Data Scientist"/>
+<img src="banner.svg" width="100%" alt="Sergio, Junior Data Scientist"/>
 
 <div align="center">
 
