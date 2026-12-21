@@ -65,8 +65,8 @@ Me gusta encontrar patrones en los datos, hacer preguntas y convertir los result
 
 | Proyecto | Qué hace | Herramientas | Resultado |
 |---|---|---|---|
-| [**[Nombre del proyecto 2]**](https://github.com/TU_USUARIO/proyecto-2) | [Una línea sobre el problema que resuelve] | Python, SQL | [Hallazgo principal] |
-| [**Proyect_gold_recovery**](https://github.com/Debonsr/Proyect_gold_recovery) | El modelo predice la cantidad de oro extraído del mineral de oro. | Python, Pandas, Matplotlib, scikit-learn | sMAPE menor con 9.38 |
+| [**Project_games_practice**](https://github.com/Debonsr/Project_games_practice) | Se realiza un analisis exploratorio para pronisticar las ventas del 2017 | Python, SQL, Pandas, Matplotlib |  PS4 y Xbox One son las plataformas en crecimiento |
+| [**Project_gold_recovery**](https://github.com/Debonsr/Project_gold_recovery) | El modelo predice la cantidad de oro extraído del mineral de oro. | Python, Pandas, Matplotlib, scikit-learn | sMAPE menor con 9.38 |
 | [**[Nombre del proyecto 3]**](https://github.com/TU_USUARIO/proyecto-3) | [Una línea sobre el problema que resuelve] | Python, scikit-learn | [Métrica obtenida, ej. F1 = 0.xx] |
 
 
